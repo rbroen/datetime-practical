@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<phpunit backupGlobals="false"
+         colors="true"
+         processIsolation="false"
+         bootstrap="test/bootstrap.php"
+>
+    <testsuites>
+        <testsuite name="DateTimePractical Tests">
+            <directory>./test/</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
